@@ -8,9 +8,6 @@ Game developer from France, working on **Unreal Engine 5** and **FiveM**.
 - **Web** — small websites and tools
 
 ## Current projects
-- 🎮 Survival game — inventory & crafting systems (UE5)
-- 👻 PS1-style horror game (UE5)
-- 🚗 Realistic car physics (UE5)
 
 ## Tech
 `Lua` `C++` `Blueprint` `HTML/CSS/JS` `SQL`
