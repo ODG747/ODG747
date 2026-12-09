@@ -46,7 +46,7 @@
     <!-- texte -->
     <rect x="72" y="84" width="56" height="6" rx="3" fill="url(#acc)"/>
     <text x="68" y="190" fill="#F5F3FF" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="2">ODG</text>
-    <text x="72" y="240" fill="#C9C5D9" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="500">Je code le gameplay de mes jeux en Unreal Engine 5.</text>
+    <text x="72" y="240" fill="#C9C5D9" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="500">Je code mes projets sur Unreal Engine 5.</text>
     <text x="72" y="282" fill="#FFB547" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="22" letter-spacing="1">gameplay programmer · Blueprints · C++ · Strasbourg</text>
   </g>
 </svg>
