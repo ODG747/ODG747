@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">ODG</title>
+  <desc id="d">Gameplay programmer en devenir, Unreal Engine 5</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0E14"/>
+      <stop offset="1" stop-color="#171226"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A1A"/>
+      <stop offset="1" stop-color="#FFB547"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="320" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+
+    <!-- grille discrete -->
+    <g stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1">
+      <path d="M0 64H1200M0 128H1200M0 192H1200M0 256H1200"/>
+      <path d="M100 0V320M200 0V320M300 0V320M400 0V320M500 0V320M600 0V320M700 0V320M800 0V320M900 0V320M1000 0V320M1100 0V320"/>
+    </g>
+
+    <!-- formes low-poly a droite -->
+    <g stroke-linejoin="round">
+      <polygon points="820,320 930,150 1040,320" fill="#7C5CFF" fill-opacity="0.18"/>
+      <polygon points="930,150 1040,320 1110,190" fill="#7C5CFF" fill-opacity="0.30"/>
+      <polygon points="1040,320 1110,190 1200,320" fill="#7C5CFF" fill-opacity="0.14"/>
+      <polygon points="1110,190 1200,110 1200,320" fill="#7C5CFF" fill-opacity="0.24"/>
+      <polygon points="930,150 1010,70 1110,190" fill="#FF7A1A" fill-opacity="0.22"/>
+      <polygon points="1010,70 1110,190 1200,110" fill="#FF7A1A" fill-opacity="0.12"/>
+      <polygon points="1010,70 1200,0 1200,110" fill="#FF7A1A" fill-opacity="0.07"/>
+      <g fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5">
+        <polyline points="820,320 930,150 1010,70 1200,0"/>
+        <polyline points="930,150 1110,190 1200,110 1010,70"/>
+        <polyline points="1040,320 1110,190"/>
+      </g>
+      <g fill="#FFB547">
+        <circle cx="930" cy="150" r="3.5"/>
+        <circle cx="1010" cy="70" r="3.5"/>
+        <circle cx="1110" cy="190" r="3.5"/>
+      </g>
+    </g>
+
+    <!-- texte -->
+    <rect x="72" y="84" width="56" height="6" rx="3" fill="url(#acc)"/>
+    <text x="68" y="190" fill="#F5F3FF" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="2">ODG</text>
+    <text x="72" y="240" fill="#C9C5D9" font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="500">Je code le gameplay de mes jeux en Unreal Engine 5.</text>
+    <text x="72" y="282" fill="#FFB547" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="22" letter-spacing="1">gameplay programmer · Blueprints · C++ · Strasbourg</text>
+  </g>
+</svg>
