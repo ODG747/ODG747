@@ -66,10 +66,6 @@ Un petit jeu indé low poly, sombre et cosy, dans l'esprit de *Dredge* (sans la 
 
 **Où j'en suis :** pré-production. Le design est validé, l'écran d'inventaire est maquetté et le code commence. Je le développe seul, avec Claude comme aide.
 
-<!-- Capture ou GIF de Canopy à ajouter ici, par exemple :
-<p align="center"><img src="assets/canopy-inventaire.png" alt="Maquette de l'inventaire de Canopy" width="80%"></p>
--->
-
 ### Autres projets
 
 **⚔️ [Valoria](https://odg747.github.io/Portfolio/projets/serveur-valoria.html)** · *Terminé*\
@@ -87,7 +83,7 @@ Mon site perso avec mes projets Unreal Engine 5, fait à la main sans framework.
 ## 🎯 Objectifs
 
 - 🎓 Entrer à **ISART Digital** en *Digital Game Programming* après le bac
-- 🕹️ Avancer **Canopy** et le montrer en GIF
+- 🕹️ Avancer **Canopy**
 - ⚙️ Passer plus de gameplay de Blueprints vers **C++**
 - 🖼️ Ajouter des captures de mes jeux sur mon portfolio
 
